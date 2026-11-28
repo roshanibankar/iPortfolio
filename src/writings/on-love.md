@@ -5,7 +5,7 @@ type: Article
 ---
 
 - **The goal is to be known, not just chosen.**
-  Being chosen can feel wonderful, but being known means someone makes room for the real, changing you, not just the version they imagined or the role you fill in their life. That's why i often find it funny when some people say they wanna have wife/husband and kids, but not try to become a great husband/wife and a great parent.
+  Being chosen feels good, but being known means someone makes room for who you really are and who you're becoming rather than holding you to a fixed image or a role you play in their life. And it works both ways, you have to let yourself be seen and grow into the role too. That's why it's wild when people want the title of a partner or parent without putting real work into becoming a great one.
 
 
 - **Shared curiosity and laughter rather than shared interests every time.**
@@ -13,10 +13,12 @@ type: Article
 
   You don't have to enjoy all the same things. You just have to enjoy discovering why the other person does. Sometimes, the best conversations come from interests you don't share, perspectives you hadn't considered, and laughing about things neither of you could have anticipated.
 
+  But it still matters to have at least an 80% overlap with interests, curiosity can stretch a connection, yet without enough shared baseline to keep things effortless, you end up doing heavy lifting just to find common ground.
+
 
 - **Accepting the Double-Edged Sword Risk**  
   Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
-
+  
 
 - **Share My Weight, But Never Outsource My Gravity**  
   I want to be independent at my own core, but at the same time trust them, give them the benefit of the doubt and try to understand *why* before jumping to conclusions. 
