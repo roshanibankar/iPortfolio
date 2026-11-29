@@ -3,88 +3,36 @@ title: On Love (Romantic, Platonic & Self)
 date: 2026-11-22
 type: Article
 ---
+A Manifesto.
 
-- **The goal is to be known, not just chosen.**
-  Being chosen feels good, but being known means someone makes room for who you really are and who you're becoming rather than holding you to a fixed image or a role you play in their life. And it works both ways, you have to let yourself be seen and grow into the role too. That's why it's wild when people want the title of a partner or parent without putting real work into becoming a great one.
+## To Be Known Is the Ultimate Intoxication 
+Anyone can pick you out of a crowded room, and sure, being chosen is a rush. But being known? That’s intimacy with no armor on. It’s someone learning your whole frequency, making space for the person you’re becoming and rising to meet you there. Don't settle for someone who just wants the title, find someone who shows up for the choreography.
 
+## Share My Weight, But Never Outsource My Gravity
+I wanna be someone people can lean on, but don't wanna make myself responsible for fixing their lives. My healing is mine, just as theirs is theirs. In the same way, I wanna trust people, accept support but remain independent and certain at my core.
 
-- **Shared curiosity and laughter rather than shared interests every time.**
-  Of course, there needs to be some overlap in interests, otherwise, what would initially bring two people together? Initial compatibility is often why you pick someone, but the willingness to remain curious about each other's worlds is a big part of why you stay.
+## Accepting the Double-Edged Sword Risk
+Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
 
-  You don't have to enjoy all the same things. You just have to enjoy discovering why the other person does. Sometimes, the best conversations come from interests you don't share, perspectives you hadn't considered, and laughing about things neither of you could have anticipated.
+## Loving Every Version of You Through the Years 
+People aren't static and neither are you, we're living, creating works of art, constantly shifting, growing and reinventing ourselves. Real forever means falling in love with every new era of the person beside you and also yourself, staying curious as the years roll by. So that one of those days when everyone occasionally finds their way back to the same dinner table, you'll have even more stories to tell.
 
-  But it still matters to have at least an 80% overlap with interests, curiosity can stretch a connection, yet without enough shared baseline to keep things effortless, you end up doing heavy lifting just to find common ground.
+## Leave Room for the Unscripted 
+I don't want a pre-written movie script anymore, no checklist of curated moments or rehearsed fantasies that get in the way of what’s actually standing in front of me. Real magic rarely arrives on cue; it lands sideways on an ordinary day when you least expect it, looking nothing like what you imagined and feeling infinitely better. I wanna leave enough open space in my life to be genuinely surprised by how someone shows up and loves me and how I get to love them.
 
+## Accountability Is The Highest Form of Gentleness
+The ability to say, “I made a mistake and I'm sorry,” without shifting blame or invalidating someone's feelings is essential to any meaningful relationship. Accountability is how trust gets repaired. It also means a clear protocol for disagreement, refusing to use the cold shoulder, emotional withdrawal or a war of "who is to blame" as weapons when things get tense. Argue it out if you have to, take a pause, sleep on the floor, just don't let your goddamn ego take the spotlight in the heat of the moment and remember to keep things light enough to laugh at yourselves once the dust settles. It comes down to communicating and dropping the ego so that pride never ruins something real.
 
-- **Accepting the Double-Edged Sword Risk**  
-  Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
-  
-
-- **Share My Weight, But Never Outsource My Gravity**  
-  I want to be independent at my own core, but at the same time trust them, give them the benefit of the doubt and try to understand *why* before jumping to conclusions. 
-
-
-- **Legacy, Aging, Decay**  
-  Let yourself enjoy being someone's friend without constantly worrying about whether you're still their friend. People evolve, change their minds and surprise you. Treat people like unfinished artwork, never assume you've figured someone out completely. Leave room to keep discovering the people you love rather than holding them hostage to an older version of themselves. So that one of those days when everyone occasionally finds their way back to the same dinner table, you'll have even more stories to tell.
-
-
-- **Accountability Is the Highest Form of Gentleness**  
-  The ability to say, “I made a mistake and I'm sorry,” without shifting blame or invalidating someone's feelings is essential to every meaningful relationship. Accountability is how trust gets repaired.
+## And lastly the distinction between platonic friendship and romantic partner
+Chemistry with a best friend who is hot. Cause...I need someone to hold me close, deeper than I've ever known whose love feels like a rodeo, knows just how to take control when I'm vulnerable, he's straight talking to my soul, conversations overload, cause training season's over....
 
 
-- **Grand Gestures Must Honor the Quiet Days**  
-
-  I have a romantic example, but the baseline is the same for friendships too. People generally think grand gestures are performative and are often dismissed as hollow. But imagine this scenario:
-
-  On a weekend, he doesn't just take me out; he organizes a private, after-hours tour of a landmark building I've been dying to see, completely cleared out just for the two of us. Inside, he has set up a small table with the exact street food we always grab on a random Tuesday, and then he hands me a rare, out-of-print architecture book I mentioned in passing months ago. Seems like he's McDreamy, right?
-
-  And don't get me wrong, a woman can do these gestures too, in the ways he'd love.
-
-  An authentic grand gesture is never a loud distraction or a generic stunt. It is an explosive, vibrant new stroke painted across your daily routine. It takes familiar pieces of your life and elevates them; it doesn't try to replace or make up for the quiet Tuesdays, but honors them.
+P.S.  
+Of course, nobody will embody all these qualities on day one. You don't need perfect people. You need people with the capacity, willingness, and desire to grow alongside you.  
+Keep your high standards. Don't abandon your values. But leave a little room for the chaotic, clumsy, beautifully human ways people try to reach them.  
+Your people are often found in spaces where they're actively pursuing interests and passions. Find the places where people you admire spend their time, and don't just wait to be discovered, initiate plans, participate and build connections.  
+And always remember to be the kind of person you hope to find in others.
 
 
-- **Love Is a Choice on a Random Tuesday**
-
-  What would a Tuesday afternoon look like with them?
-
-  If I had to write about my random Tuesday, it might look like this:
-
-  I spend the day working on architectural renders. In the evening, I get a message from him:
-
-  > Found a book I think you'd like.
-
-  We meet up.
-
-  Maybe we grab food, walk around, talk about some building, some movie, or some ridiculous friendship dilemma.
-
-  At some point, there's a hug or a hand held absentmindedly.
-
-  Nothing dramatic happens.
-
-  And I go home feeling:
-
-  > My life is better because this person is in it.
-
-  Ironically, that's not very cinematic.
-
-  But most lasting love stories are built from a lot of Tuesdays, not from one perfect kiss where the leg pops.
-
-  The same goes for catching up with friends—calling them for no reason, sometimes just to unwind, if they feel like it too. But it also means learning how the other person receives love. I don't expect everyone to express affection the way I do, but I value the willingness to understand what makes each other feel seen, appreciated and loved.
-
-
-- **And lastly the distinction between platonic friendship and romantic partner**
-
-  Chemistry with best friend who is hot.
-
-
-
-## P.S.
-
-Of course, nobody will embody all these qualities on day one. You don't need perfect people. You need people with the capacity, willingness, and desire to grow alongside you.
-
-Keep your high standards. Don't abandon your values. But leave a little room for the chaotic, clumsy, beautifully human ways people try to reach them.
-
-And remember to be the kind of person you hope to find in others.
-
-**Cheers,**  
-**Rosh**
+Cheers,
+Rosh
