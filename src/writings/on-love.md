@@ -38,7 +38,7 @@ It also means a clear protocol for disagreement, refusing to use the cold should
 It comes down to communicating and dropping the ego so that pride never ruins something real.
 
 ## The distinction between platonic friendship and romantic partner
-My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot, talks straight to my soul and knows how to take control when I let my guard down, cause baby the training season’s over!
+My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot; who talks straight to my soul, and knows how to take control when I let my guard down, cause baby the training season’s over!
 
 ## And Lastly, Coming Home to Myself
 Before romance or friendship can hold weight, I have to be a safe, honest home for myself. Self-love isn't loud or performative; it looks like keeping my word to myself, forgiving my own stumbles and staying rooted in my own worth when external validation runs dry. The better I know and back myself, the cleaner my love for everyone else becomes.
