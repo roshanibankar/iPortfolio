@@ -12,7 +12,6 @@ Anyone can love the highlight reel. Give me the unfiltered mornings, the unedite
 I wanna be someone my friends and partner can lean on, without making myself responsible for fixing their lives. There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget, and trust you to steer your own ship.
 And likewise, I wanna trust people, accept support, and let them change me while remaining independent and certain at my core.
 
-Loving myself means knowing who I am even when nobody is watching or cheering—protecting my peace, honoring my own rhythm, and refusing to abandon myself just to keep someone else comfortable. That inner grounding is what lets me show up whole instead of empty.
 
 ## Accepting the Double-Edged Sword
 Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
