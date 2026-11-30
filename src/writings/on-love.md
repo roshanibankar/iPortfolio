@@ -5,35 +5,34 @@ type: Article
 ---
 A Manifesto.
 
-## To Be Known Is the Ultimate Intoxication 
-Anyone can pick you out of a crowded room, and sure, being chosen is a rush. But being known? That’s intimacy with no armor on. It’s someone learning your whole frequency, making space for the person you’re becoming and rising to meet you there. Don't settle for someone who just wants the title, find someone who shows up for the choreography.
+## Being Known>>Being Chosen
+Anyone can love the highlight reel. Give me the unfiltered mornings, the unedited thoughts, the version of you when the room empties out. I don't want someone who just wants to stand next to the spotlight, I want someone who knows how to dance in the dark when the music stops.
 
 ## Share My Weight, But Never Outsource My Gravity
-I wanna be someone people can lean on, but don't wanna make myself responsible for fixing their lives. My healing is mine, just as theirs is theirs. In the same way, I wanna trust people, accept support but remain independent and certain at my core.
+I wanna be someone my friends and partner can lean on, without making myself responsible for fixing their lives. There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget and trust you to steer your own ship.
+And likewise, I wanna trust people, accept support, but remain independent and certain at my core.
 
-## Accepting the Double-Edged Sword Risk
+## Accepting the Double-Edged Sword
 Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
 
-## Loving Every Version of You Through the Years 
-People aren't static and neither are you, we're living, creating works of art, constantly shifting, growing and reinventing ourselves. Real forever means falling in love with every new era of the person beside you and also yourself, staying curious as the years roll by. So that one of those days when everyone occasionally finds their way back to the same dinner table, you'll have even more stories to tell.
+## Loving Every Era 
+Real forever means falling in love with every new era of your partner and the friends who witness some of your eras, staying curious as the years roll by. Cause compatibility might get you in, but curiosity makes you stay. Even when life scatters everyone into different cities and timelines, true platonic love holds the thread without keeping score, so that when everyone finally finds their way back to the same dinner table, you pick up right where you left off with even more stories to tell.
+Life may be unpredictable, but intention matters. Build a life with someone with their own direction, ambitions and purpose, who also believes in yours and supports you while you're still figuring things out.
+Of course, nobody will embody all these qualities on day one. You don't need perfect people, you need people with the capacity, willingness and desire to grow alongside you. Keep your high standards and don't abandon your values, just leave a little room for the chaotic, clumsy, beautifully human ways people try to reach them.
+And always remember to be the kind of person you hope to find in others.
 
 ## Leave Room for the Unscripted 
-I don't want a pre-written movie script anymore, no checklist of curated moments or rehearsed fantasies that get in the way of what’s actually standing in front of me. Real magic rarely arrives on cue; it lands sideways on an ordinary day when you least expect it, looking nothing like what you imagined and feeling infinitely better. I wanna leave enough open space in my life to be genuinely surprised by how someone shows up and loves me and how I get to love them.
+Your people are often found in spaces where they're actively pursuing interests and passions. Find the places where you'd like to spend time and where people you admire do so, don't just wait to be discovered, initiate plans, participate and build connections.
+But that doesn't mean I want a pre-written movie script, or a checklist of curated moments or rehearsed fantasies that get in the way of what’s actually standing in front of me. Real magic rarely arrives on cue; it lands sideways on an ordinary day when you least expect it, looking nothing like what you imagined and feeling infinitely better.  
+I wanna leave enough open space in my life to be genuinely surprised by how someone shows up and loves me and how I get to love them. 
 
 ## Accountability Is The Highest Form of Gentleness
 The ability to say, “I made a mistake and I'm sorry,” without shifting blame or invalidating someone's feelings is essential to any meaningful relationship. Accountability is how trust gets repaired. It also means a clear protocol for disagreement, refusing to use the cold shoulder, emotional withdrawal or a war of "who is to blame" as weapons when things get tense. Argue it out if you have to, take a pause, sleep on the floor, just don't let your goddamn ego take the spotlight in the heat of the moment and remember to keep things light enough to laugh at yourselves once the dust settles. It comes down to communicating and dropping the ego so that pride never ruins something real.
 
 ## And lastly the distinction between platonic friendship and romantic partner
-Chemistry with a best friend who is hot. Cause...I need someone to hold me close, deeper than I've ever known whose love feels like a rodeo, knows just how to take control when I'm vulnerable, he's straight talking to my soul, conversations overload, cause training season's over....
-
-
-P.S.  
-Of course, nobody will embody all these qualities on day one. You don't need perfect people. You need people with the capacity, willingness, and desire to grow alongside you.  
-Keep your high standards. Don't abandon your values. But leave a little room for the chaotic, clumsy, beautifully human ways people try to reach them.  
-Your people are often found in spaces where they're actively pursuing interests and passions. Find the places where people you admire spend their time, and don't just wait to be discovered, initiate plans, participate and build connections.  
-And always remember to be the kind of person you hope to find in others.
-
+My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot, talks straight to my soul and knows how to take control when I let my guard down, cause baby the training season’s over!
 
 
 **Cheers,**  
 **Rosh**
+
