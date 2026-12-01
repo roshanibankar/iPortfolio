@@ -16,12 +16,14 @@ And likewise, I wanna trust people, accept support, and let them change me while
 ## Accepting the Double-Edged Sword
 Opening yourself to meaningful connections also opens you to disappointment and heartbreak. They're a package deal. Don't let the possibility of losing people make you unwilling to welcome them.
 
+
 ## Loving Every Era 
 Real forever means falling in love with every new era of your partner—and with the friends who witness some of your eras, by staying curious as the years roll by. Compatibility might get you in, but curiosity makes you stay. Even when life scatters everyone into different cities and timelines, true platonic love holds the thread without keeping score, so you can return to the same dinner table and pick up right where you left off with even more stories to tell.
 
 Life stays unpredictable, so intention matters. I want to build a life with someone who has their own direction, ambitions, and purpose, and who still believes in mine while I figure things out.
 
 Nobody embodies all of this on day one. I don't need perfection, I need people with the capacity, willingness and desire to grow alongside me. I'll keep my high standards and hold onto my values, while leaving room for the chaotic, clumsy, human ways people try to reach them. And above all, I want to be the kind of person I hope to find in others.
+
 
 ## Leave Room for the Unscripted 
 Your people are often found in spaces where they're actively pursuing interests and passions. Find the places where you'd like to spend time and where people you admire do so, don't just wait to be discovered, initiate plans, participate and build connections.
@@ -30,6 +32,7 @@ But that doesn't mean I want a pre-written movie script, or a checklist of curat
 
 I wanna leave enough open space in my life to be genuinely surprised by how someone shows up and loves me and how I get to love them. 
 
+
 ## Accountability Is The Highest Form of Gentleness
 The ability to say, “I made a mistake and I'm sorry,” without shifting blame or invalidating someone's feelings is essential to any meaningful relationship. Accountability is how trust gets repaired. 
 
@@ -37,8 +40,14 @@ It also means a clear protocol for disagreement, refusing to use the cold should
 
 It comes down to communicating and dropping the ego so that pride never ruins something real.
 
-## The distinction between platonic friendship and romantic partner
-My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot; who talks straight to my soul, and knows how to take control when I let my guard down, cause baby the training season’s over!
+
+## Presence over Maintenance 
+I'm not saying stop maintaining your friendships and relationships by grand or small gestures to show love. But I think what adds more character to any dynamic is the presence. Maintaining doesn't excuse lack of presence.
+
+
+## The Distinction Between Platonic Friendships and a Romantic Partner
+My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot.
+
 
 ## And Lastly, Coming Home to Myself
 Before romance or friendship can hold weight, I have to be a safe, honest home for myself. Self-love isn't loud or performative; it looks like keeping my word to myself, forgiving my own stumbles and staying rooted in my own worth when external validation runs dry. The better I know and back myself, the cleaner my love for everyone else becomes.
