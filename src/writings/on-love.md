@@ -49,7 +49,7 @@ My friends get my whole heart. My partner gets that plus a best friend who’s r
 
 
 ## And Lastly, Coming Home To Myself
-Before romance or friendship can hold weight, I have to be a safe, honest home for myself. Self-love isn't loud or performative; it looks like keeping my word to myself, forgiving my own stumbles and staying rooted in my own worth when external validation runs dry. The better I know and back myself, the cleaner my love for everyone else becomes.
+Before romance or friendship can hold weight, I have to be a safe, honest home for myself. Self-love isn't loud or performative; it looks like keeping my word to myself, forgiving my own stumbles and staying rooted in my own worth when external validation runs dry. The better I know and back myself, the clearer my love for everyone else becomes.
 
 
 **Cheers,**  
