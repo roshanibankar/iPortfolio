@@ -41,7 +41,7 @@ I want to trust people, accept their support, and let them change me, while rema
 ## Accountability Is The Highest Form of Gentleness
 The ability to say, “I made a mistake and I'm sorry,” without shifting blame or invalidating someone's feelings is essential to any meaningful relationship. Accountability is how trust gets repaired. 
 
-It also means a clear protocol for disagreement, refusing to use the cold shoulder, emotional withdrawal or a war of "who is to blame" as a weapon when things get tense. Argue it out if you have to, take a pause, sleep on the floor, and when it comes down to communicating and dropping the ego, don't let pride ruin something real. And remember to keep things light enough to laugh at yourselves once the dust settles.
+It also means a clear protocol for disagreement, refusing to use the cold shoulder, emotional withdrawal or a war of "who is to blame" as a weapon when things get tense. Argue it out if you have to, take a pause, sleep on the floor, and when it comes down to communicating, dropping the ego and not letting pride ruin something real. And remember to keep things light enough to laugh at yourselves once the dust settles.
 
 
 ## The Distinction Between Platonic Friendships And A Romantic Partner
