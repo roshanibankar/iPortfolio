@@ -38,7 +38,7 @@ It also means a clear protocol for disagreement, refusing to use the cold should
 
 
 ## Presence Over Maintenance 
-I'm not saying stop maintaining your friendships and relationships with small and grand gestures. But what gives any dynamic real character is presence. Sending a birthday text or dropping a "miss you, we should catch up" every few months is maintenance, it keeps the connection on life support, not alive. Presence is putting the phone down when we're actually in the same room, remembering the small thing I mentioned in passing weeks ago and showing up with your full attention. Maintenance doesn't excuse a lack of presence.
+I'm not saying stop maintaining your friendships and relationships with small and grand gestures. But what gives any dynamic real character is presence. Sending a birthday text or dropping a "miss you, we should catch up" every few months is maintenance; it keeps the connection on life support, not alive. Presence is putting the phone down when we're actually in the same room, remembering the small thing I mentioned in passing weeks ago and showing up with your full attention. Maintenance doesn't excuse a lack of presence.
 
 
 ## The Distinction Between Platonic Friendships And A Romantic Partner
