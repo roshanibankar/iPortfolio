@@ -6,12 +6,12 @@ type: Article
 A Manifesto.
 
 ## Being Known >> Being Chosen
-Anyone can love you at your best. Give me the unfiltered mornings, the unedited thoughts, the version of you when the room empties out. I don't want someone who just wants to stand next to the spotlight, I want someone who knows how to dance in the dark when the music stops.
+Being chosen satifies the ego, being known feels like coming home. People can love you at your best, but who shows up on your uncertain days? Give me the unfiltered mornings, the unedited thoughts, the version of you when the room empties out. I don't want someone who just wants to stand next to me in the spotlight, I want someone who knows how to dance in the dark when the music stops.
 
 
 ## Share My Weight, But Never Outsource My Gravity
-I wanna be someone my friends and partner can lean on, without making myself responsible for fixing their lives. There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget and trust you to steer your own ship. 
-And likewise, I wanna trust people, accept support, and let them change me while remaining independent and certain at my core.
+I want to be someone my friends and partner can lean on, without making myself responsible for fixing their lives. There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget and trust you to steer your own ship. 
+And likewise, I want to trust people, accept their support, and let them change me, while remaining independent and certain at my core.
 
 
 ## Accepting The Double-Edged Sword
@@ -20,7 +20,7 @@ Playing it safe protects you from pain, but it also guarantees you never feel th
 
 
 ## Curious About Every Changing Era 
-Real forever means falling in love with every new era of your partner and your friends, by staying curious as the years roll by. Compatibility gets you in; curiosity makes you stay. Even when life scatters everyone into different cities and timelines, true platonic love holds the thread without keeping score, letting you return to the same dinner table and pick up right where you left off.
+Compatibility gets you in; curiosity makes you stay. Even when life scatters everyone into different cities and timelines, true platonic love holds the thread without keeping score, letting you return to the same dinner table and pick up right where you left off.
 
 Because life stays unpredictable, I want to build with people who have their own direction and purpose, and who believe in themselves and me while we are still figuring things out. Nobody embodies all of this on day one. I don't need perfection, just the capacity and willingness to grow alongside me. 
 
