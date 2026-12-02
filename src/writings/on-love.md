@@ -21,7 +21,7 @@ Opening myself to meaningful connections also opens me to disappointment and hea
 Playing it safe protects me from pain, but it also guarantees I might never feel the parts of life that actually make me feel alive.
 
 
-## Curious About Every Changing Era 
+## Curious Through Every Changing Era 
 Compatibility gets you in; curiosity makes you stay. Friendships are often harder to navigate than romantic relationships, not because romance runs on a rulebook, but because friendships rarely come with a built-in agreement around commitment, and everyone shows up with different love languages. 
 
 Underneath it all, the friction is rarely a lack of care—it’s mismatched expectations. That’s where choosing curiosity over keeping score by asking instead of assuming, changes everything. It’s how two people can walk different timelines, still return to the same dinner table and pick up right where they left off without carrying quiet resentment.
