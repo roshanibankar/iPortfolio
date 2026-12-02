@@ -10,19 +10,21 @@ Being chosen satisfies the ego, being known feels like coming home.
 People can love you at your best, but who shows up on your uncertain days? Give me the unfiltered mornings, the unedited thoughts, the version of you when the room empties out. I don't want someone who just wants to stand next to me in the spotlight, I want someone who knows how to dance in the dark when the music stops.
 
 
-## Share My Weight, But Never Outsource My Gravity
-I want to be someone my friends and partner can lean on, without making myself responsible for fixing their lives. I want to remind myself that it's okay to feel and share thoughts of care/resentment/anger but not at the expense of someone's peace.
-There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget, and trust you to steer your own ship. 
-I want to trust people, accept their support, and let them change me, while remaining independent and certain at my core.
-
-
 ## Accepting The Double-Edged Sword
 Opening myself to meaningful connections also opens me to disappointment and heartbreak. They're a package deal. I don't want to let the possibility of losing people make me unwilling to welcome them.
 Playing it safe protects me from pain, but it also guarantees I might never feel the parts of life that actually make me feel alive.
 
 
+## Share My Weight, But Never Outsource My Gravity
+I want to be someone my friends and partner can lean on, without making myself responsible for fixing their lives. I want to remind myself that it's okay to feel and share uncertain thoughts and emotions but not always at the expense of someone's peace or mine.
+There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget, and trust you to steer your own ship. 
+I want to trust people, accept their support, and let them change me, while remaining independent and certain at my core.
+
+
 ## Curious About Every Changing Era 
-Compatibility gets you in; curiosity makes you stay. Even when life scatters everyone into different cities and timelines, true platonic love holds the thread without keeping score, letting you return to the same dinner table and pick up right where you left off. I want to stay curious about the people I love and let go of people who have chosen otherwise.
+Compatibility gets you in; curiosity makes you stay. Friendships are often harder to navigate than romantic relationships, not because romance runs on a rulebook, but because friendships rarely come with a built-in agreement around commitment, and everyone shows up with different love languages. 
+
+Underneath it all, the friction is rarely a lack of care—it’s mismatched expectations. That’s where choosing curiosity over keeping score—asking instead of assuming, changes everything. It’s how two people can walk different timelines, still return to the same dinner table and pick up right where they left off without carrying quiet resentment.
 
 
 ## Leave Room For The Unscripted 
@@ -42,7 +44,7 @@ I'm not saying stop maintaining your friendships and relationships with small an
 
 
 ## The Distinction Between Platonic Friendships And A Romantic Partner
-My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot. :))
+My friends get my whole heart. My partner gets that plus a best friend who’s ridiculously hot :))
 
 
 ## And Lastly, Coming Home To Myself
