@@ -11,8 +11,9 @@ People can love you at your best, but who shows up on your uncertain days? Give 
 
 
 ## Share My Weight, But Never Outsource My Gravity
-I want to be someone my friends and partner can lean on, without making myself responsible for fixing their lives. There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget, and trust you to steer your own ship. 
-And likewise, I want to trust people, accept their support, and let them change me, while remaining independent and certain at my core.
+I want to be someone my friends and partner can lean on, without making myself responsible for fixing their lives. I want to remind myself that it's okay to feel and share thoughts of care/resentment/anger but not at the expense of someone's peace.
+There’s a specific grace in friendships where nobody is trying to rescue you, just people who sit with you in the mess, remind you who you are when you forget, and trust you to steer your own ship. 
+I want to trust people, accept their support, and let them change me, while remaining independent and certain at my core.
 
 
 ## Accepting The Double-Edged Sword
