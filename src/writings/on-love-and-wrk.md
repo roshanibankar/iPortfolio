@@ -1,6 +1,6 @@
 ---
 title: On Love & Wrk 
-date: 2026-12-28
+date: 2026-12-29
 type: Article
 ---
 
