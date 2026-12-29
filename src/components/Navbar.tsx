@@ -28,8 +28,8 @@ export default function Navbar({ toggleDarkMode, darkMode }: Props) {
   <Link to="/resume" onClick={handleLinkClick} data-text="03 : Resume"> Resume</Link>
   <span className="nav-separator">|</span> 
   
-  {/* <Link to="/writings" onClick={handleLinkClick} data-text="02 : Writings"> Writings</Link>
-  <span className="nav-separator">|</span>  */}
+  <Link to="/writings" onClick={handleLinkClick} data-text="02 : Writings"> Writings</Link>
+  <span className="nav-separator">|</span> 
   
   <Link to="/travel" onClick={handleLinkClick} data-text="04 : Travel"> Travel</Link>
   
